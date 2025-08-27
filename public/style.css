@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+    gap: 20px;
+    background-color: #154c79;
+}
+
+.container{
+    background-color: #abdbe3;
+     padding: 20px;
+     width: 400px;
+     height: 200px;
+}
+
+.sp{
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 500;
+    font-size: 1.5rem;
+}
+.outerlink{
+    margin: 20px;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+}
+
+button{
+    padding: 5px 20px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 30px;
+    background-color: #154c79;
+    color: #ffffff;
+    cursor: pointer;
+   
+}

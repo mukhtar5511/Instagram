@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>show all</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h2 class="sp">all the posts are listed here</h2>
+    <a href="/view/add" class="outerlink">add new post</a>
+    <div class="parent">
+    <% for(let iterVar of user) { %>
+        
+       <div class="container">
+            <h4>user id: <%= iterVar.id  %></h4>
+            <h1>username: <%= iterVar.name  %></h1>
+            <h3>email: <%= iterVar.email  %></h3>
+            <a href="/view/<%=iterVar.id%>">view</a>
+            <a href="/view/<%=iterVar.id%>/edit">edit</a>
+
+            <form method="post" action="/<%=iterVar.id%>?_method=DELETE">
+                <button>delete</button>
+            </form>
+         </div> 
+    <% } %>
+    </div> 
+   
+    
+</body>
+</html>
